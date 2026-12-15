@@ -1,0 +1,5 @@
+# PyTorch з підтримкою GPU NVIDIA (CUDA 12.8) для навчання нейромереж на Windows/Linux.
+# RTX 50xx (Blackwell, sm_120) вимагає PyTorch >= 2.7 саме зі збіркою cu128 (або новішою).
+# Встановлювати ПЕРЕД requirements.txt:  pip install -r requirements-cuda.txt
+--index-url https://download.pytorch.org/whl/cu128
+torch>=2.7

@@ -106,7 +106,7 @@ cd ~/Desktop/StateMap_Dashboard && .venv/bin/jupyter nbconvert --to notebook --e
 Параметри в першій комірці коду: `RUN_SPLITS` – поділи, `QUICK = True` – швидка перевірка (перезаписує
 `artifacts/`). Розділ 7 «Результати» виконується окремо, лише з артефактів.
 
-**6. Інформаційна панель** – http://localhost:8501.
+**6. Інформаційна панель**
 
 ```bash
 cd ~/Desktop/StateMap_Dashboard && .venv/bin/streamlit run app/app.py
